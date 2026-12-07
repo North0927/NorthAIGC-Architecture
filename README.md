@@ -4,19 +4,7 @@ NorthAIGC 是面向 Windows 的短剧制作客户端，把剧本、资产、分�
 
 ## 模块关系
 
-```mermaid
-flowchart LR
-    U["创作者"] --> UI["桌面工作台<br/>Electron + React"]
-    UI --> LS["本机应用服务<br/>Node.js"]
-    LS --> DB["项目索引与状态<br/>SQLite"]
-    LS --> FS["项目资料与产物<br/>本机文件"]
-    LS --> WF["制作推进<br/>剧本 · 资产 · 分镜 · 输出"]
-    WF --> EN["剧本与分镜编译"]
-    WF --> MR["文字、图片、视频<br/>模型调用与任务回收"]
-    LS --> CP["授权版控制服务<br/>账号、会话、权限与额度"]
-    CP --> PD["团队管理数据<br/>PostgreSQL"]
-    EXT["命令行或模型上下文协议<br/>CLI / MCP"] --> LS
-```
+![NorthAIGC 客户端模块关系图](architecture.svg)
 
 ## 两种运行方式
 
