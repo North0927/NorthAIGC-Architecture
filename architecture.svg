@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 668" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="668" viewBox="0 0 1280 668" role="img" aria-labelledby="title desc">
   <title id="title">NorthAIGC 客户端模块关系图</title>
   <desc id="desc">创作者经桌面工作台进入本机服务。本机服务连接 SQLite、项目文件、制作流程及授权版控制服务。经用户启用的 CLI 与 MCP 接入本机服务。</desc>
   <defs>
