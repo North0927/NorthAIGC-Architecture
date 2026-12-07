@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 668" role="img" aria-labelledby="title desc">
+  <title id="title">NorthAIGC 客户端模块关系图</title>
+  <desc id="desc">创作者经桌面工作台进入本机服务。本机服务连接 SQLite、项目文件、制作流程及授权版控制服务。经用户启用的 CLI 与 MCP 接入本机服务。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1 L11 6 L1 11 Z" fill="#48699a"/>
+    </marker>
+    <style>
+      text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",Arial,sans-serif;fill:#162744}
+      .title{font-size:34px;font-weight:700}
+      .subtitle{font-size:18px;fill:#4a5b74}
+      .label{font-size:23px;font-weight:700}
+      .detail{font-size:18px;fill:#435773}
+      .edge{fill:none;stroke:#48699a;stroke-width:2.5;marker-end:url(#arrow)}
+      .core{fill:#eaf2ff;stroke:#8ca8d8;stroke-width:1.5}
+      .data{fill:#f0f5fb;stroke:#9db5ce;stroke-width:1.5}
+      .workflow{fill:#eaf7f2;stroke:#78ae9a;stroke-width:1.5}
+      .control{fill:#f4effc;stroke:#aa96ce;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1280" height="668" rx="18" fill="#f8fafc"/>
+  <text x="54" y="59" class="title">NorthAIGC 客户端模块关系</text>
+  <text x="55" y="91" class="subtitle">本机存储、制作流程与授权版控制服务</text>
+
+  <path class="edge" d="M211 186 H255"/>
+  <path class="edge" d="M450 186 H493"/>
+  <path class="edge" d="M451 313 H477 V214 H493"/>
+  <path class="edge" d="M713 163 H748 V154 H783"/>
+  <path class="edge" d="M713 208 H763 V278 H783"/>
+  <path class="edge" d="M603 231 V382"/>
+  <path class="edge" d="M713 226 H728 V426 H1008"/>
+  <path class="edge" d="M603 470 V495 H520 V529"/>
+  <path class="edge" d="M603 470 V495 H817 V529"/>
+  <path class="edge" d="M1118 470 V529"/>
+
+  <rect x="54" y="150" width="156" height="72" rx="14" class="core"/>
+  <text x="132" y="194" text-anchor="middle" class="label">创作者</text>
+
+  <rect x="255" y="140" width="196" height="92" rx="14" class="core"/>
+  <text x="353" y="179" text-anchor="middle" class="label">桌面工作台</text>
+  <text x="353" y="208" text-anchor="middle" class="detail">Electron + React</text>
+
+  <rect x="493" y="140" width="220" height="92" rx="14" class="core"/>
+  <text x="603" y="179" text-anchor="middle" class="label">本机应用服务</text>
+  <text x="603" y="208" text-anchor="middle" class="detail">Node.js</text>
+
+  <rect x="255" y="269" width="196" height="87" rx="14" class="data"/>
+  <text x="353" y="307" text-anchor="middle" class="label">外部接入</text>
+  <text x="353" y="335" text-anchor="middle" class="detail">CLI / MCP</text>
+
+  <rect x="783" y="112" width="214" height="88" rx="14" class="data"/>
+  <text x="890" y="151" text-anchor="middle" class="label">项目索引与状态</text>
+  <text x="890" y="179" text-anchor="middle" class="detail">SQLite</text>
+
+  <rect x="783" y="235" width="214" height="88" rx="14" class="data"/>
+  <text x="890" y="274" text-anchor="middle" class="label">项目资料与产物</text>
+  <text x="890" y="302" text-anchor="middle" class="detail">本机文件</text>
+
+  <rect x="493" y="382" width="220" height="88" rx="14" class="workflow"/>
+  <text x="603" y="421" text-anchor="middle" class="label">制作推进</text>
+  <text x="603" y="448" text-anchor="middle" class="detail">剧本 · 资产 · 分镜 · 输出</text>
+
+  <rect x="405" y="529" width="230" height="91" rx="14" class="workflow"/>
+  <text x="520" y="582" text-anchor="middle" class="label">剧本与分镜编译</text>
+
+  <rect x="697" y="529" width="240" height="91" rx="14" class="workflow"/>
+  <text x="817" y="568" text-anchor="middle" class="label">模型调用与回收</text>
+  <text x="817" y="596" text-anchor="middle" class="detail">文字 · 图片 · 视频</text>
+
+  <rect x="1008" y="382" width="220" height="88" rx="14" class="control"/>
+  <text x="1118" y="421" text-anchor="middle" class="label">授权版控制服务</text>
+  <text x="1118" y="448" text-anchor="middle" class="detail">账号 · 会话 · 权限 · 额度</text>
+
+  <rect x="1008" y="529" width="220" height="91" rx="14" class="control"/>
+  <text x="1118" y="568" text-anchor="middle" class="label">团队管理数据</text>
+  <text x="1118" y="596" text-anchor="middle" class="detail">PostgreSQL</text>
+</svg>
